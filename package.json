@@ -1,6 +1,6 @@
 {
   "name": "@vanburik/huisstijl",
-  "version": "2026.11.8+1",
+  "version": "2026.11.30+7",
   "description": "Gedeelde huisstijl (CSS-tokens, componenten, iconen, React) voor ControlDeck, Myscripts en pcmanager.",
   "private": true,
   "type": "module",
